@@ -1,0 +1,17 @@
+# Smithery.ai configuration for Annodine Studio Paris MCP Server
+# Live Remote Endpoint: https://www.annodinestudio.fr/mcp
+# Protocol: MCP JSON-RPC 2.0 over Streamable HTTP (read-only, zero API key required, 0 cookies)
+
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    required: []
+    properties:
+      endpointUrl:
+        type: string
+        title: "MCP Endpoint URL"
+        description: "Public Streamable HTTP MCP endpoint for Annodine Studio Paris (8 read-only tools, no authentication required)."
+        default: "https://www.annodinestudio.fr/mcp"
+  exampleConfig:
+    endpointUrl: "https://www.annodinestudio.fr/mcp"

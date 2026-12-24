@@ -1,0 +1,45 @@
+{
+  "name": "annodine-studio-tools",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT studio photometry, Paris solar path, B2B quote, bilingual technical rider / call sheet engines, 2027 Global Studio Pricing Observatory open dataset (CC0-1.0, DOI 10.5281/zenodo.25611941), and live Streamable HTTP MCP server for Annodine Studio Paris.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Annodine Studio <booking@annodinestudio.fr>",
+  "homepage": "https://www.annodinestudio.fr/en/tools/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DONJELESEIN/annodine-studio-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DONJELESEIN/annodine-studio-tools/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "photography",
+    "studio-lighting",
+    "photometry",
+    "solar-path",
+    "paris",
+    "open-data",
+    "zenodo",
+    "production-tools"
+  ],
+  "engines": {
+    "node": ">=20.10.0"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./catalog": "./data/catalog.mjs",
+    "./quote": "./engines/quote-engine.mjs",
+    "./docs": "./engines/production-docs-engine.mjs",
+    "./optics-lighting": "./engines/optics-lighting-engine.mjs",
+    "./mcp": "./mcp/annodine-mcp.mjs"
+  },
+  "scripts": {
+    "start": "node server/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {}
+}

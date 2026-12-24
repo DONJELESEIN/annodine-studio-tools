@@ -1,0 +1,21 @@
+CC0 1.0 Universal (Public Domain Dedication)
+
+Statement of Purpose
+
+The laws of most jurisdictions throughout the world automatically confer
+exclusive Copyright and Related Rights upon the creator and subsequent owner(s)
+of an original work of authorship and/or a database.
+
+The person who associated a work with this deed (Annodine Studio / SAS ANNODINE
+STUDIO) has dedicated the 2027 Annual Global Photo, Film & Event Studio Rental
+Price Observatory dataset (global-studio-pricing-2027.json and
+global-studio-pricing-2027.csv, DOI: 10.5281/zenodo.25611941) to the public
+domain by waiving all of his or her rights to the work worldwide under copyright
+law, including all related and neighboring rights, to the extent allowed by law.
+
+You can copy, modify, distribute and perform the work, even for commercial
+purposes, all without asking permission.
+
+No Warranties: The work is provided "as is", without warranty of any kind.
+
+Full legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
