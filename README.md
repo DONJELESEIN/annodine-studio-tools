@@ -1,5 +1,7 @@
 # Annodine Studio Tools & Public MCP Server
 
+[![DONJELESEIN/annodine-studio-tools MCP server](https://glama.ai/mcp/servers/DONJELESEIN/annodine-studio-tools/badges/score.svg)](https://glama.ai/mcp/servers/DONJELESEIN/annodine-studio-tools)
+
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
 [![Data License: CC0-1.0](https://img.shields.io/badge/Data_License-CC0_1.0-lightgrey.svg)](data/observatory-2027/LICENSE-CC0-1.0.txt)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25611941.svg)](https://doi.org/10.5281/zenodo.25611941)
