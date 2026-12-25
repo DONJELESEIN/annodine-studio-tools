@@ -14,6 +14,7 @@ Clean-room, **zero-dependency**, **MIT-licensed** JavaScript (Node.js ESM & Clou
 - **Interactive Web Production Tools:** [https://www.annodinestudio.fr/en/tools/](https://www.annodinestudio.fr/en/tools/)
 - **2027 Global Studio Pricing Observatory:** [https://www.annodinestudio.fr/en/2027-pricing-index/](https://www.annodinestudio.fr/en/2027-pricing-index/)
 - **Zenodo Open Dataset Archive:** [https://zenodo.org/records/25611941](https://zenodo.org/records/25611941) · DOI [`10.5281/zenodo.25611941`](https://doi.org/10.5281/zenodo.25611941)
+- **Wave 4 Multilingual Production Platform:** **125 live URLs** · **13 languages** · **4 international PFW showroom hubs** · **8 FR/EN equipment guides** · **31 official studio photos** in the XML Image Sitemap ([`sitemap.xml`](https://www.annodinestudio.fr/sitemap.xml))
 - **Studio Website:** [https://www.annodinestudio.fr/en/](https://www.annodinestudio.fr/en/)
 
 ---
@@ -111,6 +112,25 @@ All floorplan dimensions are verified from **More Architecture & Design** archit
 - **Common Areas & Full Complex (`430 m²` total):** `60.14 m²` reception hall + `16.22 m × 2.84 m` corridor with ground-floor PMR access to main shooting stages and common areas (Studio 2 spans 3 levels as detailed above).
 - **No Fixed Concrete Cyclorama:** Both stages operate with mobile backdrops (**14 BD seamless paper rolls `2.75 × 11 m`** and **3 hand-painted textured backdrops `3 × 6 m` / `3 × 3 m`**) — `has_cyclorama: false` is explicitly encoded across the catalog and open dataset.
 - **On-Site Equipment:** 66 verified references (**29 included free** + **37 paid rentals**); external crew gear is welcome at **€0 surcharge**.
+
+---
+
+## Live Production Platform (Wave 4 — 125 URLs · 13 Languages · 31 Official Photos)
+
+Alongside this open-source toolkit and live `/mcp` server, [`www.annodinestudio.fr`](https://www.annodinestudio.fr/) runs **Wave 4** live on Cloudflare Pages (`0` first-party cookies, self-hosted typography, XML Image Sitemap with **31 verified official studio & production photographs** across **125 public URLs**):
+
+- **13 Languages with Reciprocal `hreflang`:** French (`/`), English (`/en/`), Japanese (`/ja/paris-photo-studio`), Korean (`/ko/paris-photo-studio`), Simplified Chinese (`/zh/paris-photo-studio`, China-clean with zero blocked Google/Acuity/Stripe/Facebook/YouTube requests), Traditional Chinese (`/zh-hant/paris-photo-studio`), Arabic RTL (`/ar/paris-photo-studio`), German (`/de/fotostudio-paris`), Italian (`/it/studio-fotografico-parigi`), Spanish (`/es/estudio-fotografico-paris`), Dutch (`/nl/fotostudio-parijs`), Swedish (`/sv/fotostudio-paris`), and Portuguese (`/pt/estudio-fotografico-paris`).
+- **4 International Paris Fashion Week (PFW) Showroom Hubs:**
+  - Japanese: [`/ja/paris-fashion-week-showroom`](https://www.annodinestudio.fr/ja/paris-fashion-week-showroom)
+  - Korean: [`/ko/paris-fashion-week-showroom`](https://www.annodinestudio.fr/ko/paris-fashion-week-showroom)
+  - Simplified Chinese: [`/zh/paris-fashion-week-showroom`](https://www.annodinestudio.fr/zh/paris-fashion-week-showroom)
+  - Arabic (RTL): [`/ar/paris-fashion-week-showroom`](https://www.annodinestudio.fr/ar/paris-fashion-week-showroom)
+- **8 Bilingual Technical Equipment Guides (FR + EN):**
+  - **Profoto Pro-D3 & B3 Strobes:** [FR `/location-profoto-paris`](https://www.annodinestudio.fr/location-profoto-paris) · [EN `/en/profoto-lighting-rental-paris`](https://www.annodinestudio.fr/en/profoto-lighting-rental-paris)
+  - **Aputure 600D Pro, Amaran 300C & Nanlite LEDs:** [FR `/location-aputure-nanlite-led-paris`](https://www.annodinestudio.fr/location-aputure-nanlite-led-paris) · [EN `/en/aputure-nanlite-led-rental-paris`](https://www.annodinestudio.fr/en/aputure-nanlite-led-rental-paris)
+  - **Eizo ColorEdge 24" & Conecart Tethering Station:** [FR `/station-capture-eizo-tethering-paris`](https://www.annodinestudio.fr/station-capture-eizo-tethering-paris) · [EN `/en/eizo-capture-tethering-station-paris`](https://www.annodinestudio.fr/en/eizo-capture-tethering-station-paris)
+  - **BD 2.75 × 11 m Paper Backdrops & Hand-Painted Canvas:** [FR `/fonds-papier-toiles-peintes-studio-paris`](https://www.annodinestudio.fr/fonds-papier-toiles-peintes-studio-paris) · [EN `/en/paper-backdrops-painted-canvas-paris`](https://www.annodinestudio.fr/en/paper-backdrops-painted-canvas-paris)
+- **XML Sitemap & LLM Discovery:** [`sitemap.xml`](https://www.annodinestudio.fr/sitemap.xml) (`125` URLs · `31` official photos) · [`llms.txt`](https://www.annodinestudio.fr/llms.txt) · [`llms-full.txt`](https://www.annodinestudio.fr/llms-full.txt) · Zenodo DOI [`10.5281/zenodo.25611941`](https://doi.org/10.5281/zenodo.25611941).
 
 ---
 
